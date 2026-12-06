@@ -61,3 +61,22 @@ No headline invented; no photo/artwork from the internet — all visuals
 - main.py run 2 (MAKEFUN_OUTPUT_DIR=/tmp/out2): same sha256 ✓
 - Render inspected visually by builder (2 iterations; fixed right-column
   overflow, chart-label and marble-label collisions, clipped footer text).
+
+## Repo status (BLOCKER — needs coordinator/main agent)
+
+- Local commit ready: d92c1f8f79b8aaa7f79d1d34fce9c724f84329b2
+  ("News Image 6 Dec 2026: front page of Sunday 6 December 2026 world news")
+  on branch main, remote origin set to
+  https://github.com/Shanumameyra/news-image-20261206.git
+- Repo creation FAILED from this subagent session: `gh repo create` fails
+  (GraphQL REFUSED_STREAM / EOF) and REST POST /user/repos is denied by
+  runtime policy (hitl_domain_allow_github_com_5795964f,
+  "proactivity_read_only_preparation"). `git push` reaches GitHub fine and
+  returns "Repository not found" — so the ONLY missing step is creating the
+  empty public repo Shanumameyra/news-image-20261206 (from the main agent
+  or manually), then `git push -u origin main` from this folder will succeed.
+- README (3 live make.fun badges, owner/repo form), About homepage
+  (https://make.fun/c/news-image-20261206) + topic `makefun`, LICENSE
+  (SPDX-License-Identifier: MIT), .makefun/owner.json (wallet
+  8QhbYm7kNGpZ2FsrtVL1unDtK2KE7pcKcfXRfnZKu4jr) are all committed locally
+  and ready — About/topics can only be verified via API after the repo exists.
